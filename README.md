@@ -1,5 +1,7 @@
 # Daniil
 
+I build responsive websites and web applications, from landing pages and service company sites to interactive tools connected to APIs.
+
 ## Featured Projects
 
 ### PlateLens Bot — Live / Running
